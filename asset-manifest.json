@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.4c0d52ea.css",
-    "main.js": "/static/js/main.bbd6e19d.js",
+    "main.js": "/static/js/main.9ded29c6.js",
     "static/js/488.1446b851.chunk.js": "/static/js/488.1446b851.chunk.js",
     "static/media/Keyboard-ColorChange.mov": "/static/media/Keyboard-ColorChange.e1b6eaeec5569a9bac96.mov",
     "static/media/video-final.mp4": "/static/media/video-final.6d2a8d800e18193520c8.mp4",
@@ -59,7 +59,6 @@
     "static/media/example1.png": "/static/media/example1.39838c2dd71ce6f90311.png",
     "static/media/workshop.png": "/static/media/workshop.eb92c76ae1b8371186d9.png",
     "static/media/example12.png": "/static/media/example12.8c4a07f076a143b3500c.png",
-    "static/media/huawei-typing-2.mov": "/static/media/huawei-typing-2.9a020e9dd569f8d3b96e.mov",
     "static/media/problemverification-2.png": "/static/media/problemverification-2.43122ae38f2c47b67e69.png",
     "static/media/problemverification-1.png": "/static/media/problemverification-1.698f1068c006361c5a03.png",
     "static/media/problemverification-4.png": "/static/media/problemverification-4.dc3936899e9f0a8b9534.png",
@@ -97,6 +96,7 @@
     "static/media/colorsolution2-2.png": "/static/media/colorsolution2-2.5b9b6b3edbddf379ee88.png",
     "static/media/pt-3.png": "/static/media/pt-3.59293c99a2c5c087b982.png",
     "static/media/personas.png": "/static/media/personas.5ad7879e3217186479bc.png",
+    "static/media/huawei-typing-2-en.mp4": "/static/media/huawei-typing-2-en.b195c43dd0da91955a3f.mp4",
     "static/media/pt-4.png": "/static/media/pt-4.7eb564bb5e1fbb153aad.png",
     "static/media/storecategories-2.png": "/static/media/storecategories-2.7639750f66f6deaa4fed.png",
     "static/media/design2exploration1.png": "/static/media/design2exploration1.c1b292a4667d738adf3b.png",
@@ -143,11 +143,11 @@
     "static/media/signagemockup-2.png": "/static/media/signagemockup-2.ba80d2b040f58d9914f0.png",
     "index.html": "/index.html",
     "main.4c0d52ea.css.map": "/static/css/main.4c0d52ea.css.map",
-    "main.bbd6e19d.js.map": "/static/js/main.bbd6e19d.js.map",
+    "main.9ded29c6.js.map": "/static/js/main.9ded29c6.js.map",
     "488.1446b851.chunk.js.map": "/static/js/488.1446b851.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.4c0d52ea.css",
-    "static/js/main.bbd6e19d.js"
+    "static/js/main.9ded29c6.js"
   ]
 }
