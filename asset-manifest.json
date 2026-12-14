@@ -1,6 +1,6 @@
 {
   "files": {
-    "main.css": "/static/css/main.408873b7.css",
+    "main.css": "/static/css/main.9e75f8f0.css",
     "main.js": "/static/js/main.89d62891.js",
     "static/js/488.1446b851.chunk.js": "/static/js/488.1446b851.chunk.js",
     "static/media/Keyboard-ColorChange.mov": "/static/media/Keyboard-ColorChange.e1b6eaeec5569a9bac96.mov",
@@ -174,12 +174,12 @@
     "static/media/design1exporation2.png": "/static/media/design1exporation2.b31dfbcd5dde25fc3b36.png",
     "static/media/signagemockup-2.png": "/static/media/signagemockup-2.ba80d2b040f58d9914f0.png",
     "index.html": "/index.html",
-    "main.408873b7.css.map": "/static/css/main.408873b7.css.map",
+    "main.9e75f8f0.css.map": "/static/css/main.9e75f8f0.css.map",
     "main.89d62891.js.map": "/static/js/main.89d62891.js.map",
     "488.1446b851.chunk.js.map": "/static/js/488.1446b851.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.408873b7.css",
+    "static/css/main.9e75f8f0.css",
     "static/js/main.89d62891.js"
   ]
 }
