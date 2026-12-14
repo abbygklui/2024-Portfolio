@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.9e75f8f0.css",
-    "main.js": "/static/js/main.89d62891.js",
+    "main.css": "/static/css/main.9d9435fb.css",
+    "main.js": "/static/js/main.63879952.js",
     "static/js/488.1446b851.chunk.js": "/static/js/488.1446b851.chunk.js",
     "static/media/Keyboard-ColorChange.mov": "/static/media/Keyboard-ColorChange.e1b6eaeec5569a9bac96.mov",
     "static/media/video-final.mp4": "/static/media/video-final.6d2a8d800e18193520c8.mp4",
@@ -123,6 +123,7 @@
     "static/media/NeueHaasUnicaW1G-Medium.woff": "/static/media/NeueHaasUnicaW1G-Medium.772051461597f5d5af17.woff",
     "static/media/NeueHaasUnicaW1G-Bold.woff": "/static/media/NeueHaasUnicaW1G-Bold.ac8ae8ab1ac5336b1da1.woff",
     "static/media/sitevisit-3.png": "/static/media/sitevisit-3.57f710c08aae16d0512f.png",
+    "static/media/NeueHaasUnicaW1G-Light.woff": "/static/media/NeueHaasUnicaW1G-Light.4721db4e68ae49da21a1.woff",
     "static/media/HealTheWebA-Regular.woff": "/static/media/HealTheWebA-Regular.21930450dc94c55e6ced.woff",
     "static/media/design5exploration2.png": "/static/media/design5exploration2.b835326dcb20f8d0e3ba.png",
     "static/media/final-5.png": "/static/media/final-5.46170e57c30a84a4251c.png",
@@ -174,12 +175,12 @@
     "static/media/design1exporation2.png": "/static/media/design1exporation2.b31dfbcd5dde25fc3b36.png",
     "static/media/signagemockup-2.png": "/static/media/signagemockup-2.ba80d2b040f58d9914f0.png",
     "index.html": "/index.html",
-    "main.9e75f8f0.css.map": "/static/css/main.9e75f8f0.css.map",
-    "main.89d62891.js.map": "/static/js/main.89d62891.js.map",
+    "main.9d9435fb.css.map": "/static/css/main.9d9435fb.css.map",
+    "main.63879952.js.map": "/static/js/main.63879952.js.map",
     "488.1446b851.chunk.js.map": "/static/js/488.1446b851.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.9e75f8f0.css",
-    "static/js/main.89d62891.js"
+    "static/css/main.9d9435fb.css",
+    "static/js/main.63879952.js"
   ]
 }
